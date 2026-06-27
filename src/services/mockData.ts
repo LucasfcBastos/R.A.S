@@ -8,9 +8,9 @@ import {
   AIInsight,
 } from '../types';
 
-// Base farm coordinates (Mato Grosso region)
-const BASE_LAT = -15.601;
-const BASE_LNG = -56.097;
+// Base farm coordinates (região rural próxima à Usina Velha, entre São Francisco de Goiás e Jesúpolis/GO)
+const BASE_LAT = -15.895;
+const BASE_LNG = -49.290;
 
 const generateAIInsights = (animalId: string): AIInsight[] => [
   {
